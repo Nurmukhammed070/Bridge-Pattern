@@ -6,10 +6,9 @@ public class Main {
         RemoteControl basicRemote = new BasicRemote(tv);
         RemoteControl advancedRemote = new AdvancedRemote(light);
 
-        System.out.println("---- Using Basic Remote with TV ----");
         basicRemote.control();
 
-        System.out.println("\n---- Using Advanced Remote with Light ----");
+        System.out.println();
         advancedRemote.control();
     }
 }
